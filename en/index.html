@@ -63,14 +63,14 @@
         "applicationCategory": "SecurityApplication",
         "inLanguage": "en",
         "url": "https://safephone.io.vn/en/",
-        "downloadUrl": "https://play.google.com/store/apps/details?id=com.ease_studio.phone_lookup&amp;hl=en",
-        "installUrl": "https://play.google.com/store/apps/details?id=com.ease_studio.phone_lookup&amp;hl=en",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.ease_studio.phone_lookup&hl=en",
+        "installUrl": "https://play.google.com/store/apps/details?id=com.ease_studio.phone_lookup&hl=en",
         "image": "https://safephone.io.vn/assets/og-image.png",
         "screenshot": "https://safephone.io.vn/assets/screenshots/main_screen.png",
         "description": "Anti-scam app for Android: blocks calls from unknown numbers, checks suspicious links, blocks fake websites and alerts you when a family member gets a suspicious call or link.",
         "featureList": "Block unknown callers, Block calls by number prefix, Scam link checker, Fake website blocker, Ad blocker, Family alerts",
         "publisher": { "@id": "https://safephone.io.vn/en/#org" },
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "VND" }
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
       },
       {
         "@type": "FAQPage",
@@ -138,7 +138,30 @@
     .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
     .card p{margin:0 0 10px}
     .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
-    .feature{display:grid;gap:24px;grid-template-columns:1fr 1.2fr;align-items:start;margin-bottom:36px}
+    /* Feature section: each .feature becomes a responsive grid card */
+    #tinh-nang .wrap{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));
+      gap:20px;
+    }
+    #tinh-nang .wrap > h2,
+    #tinh-nang .wrap > .intro,
+    #tinh-nang .wrap > p:last-child{grid-column:1 / -1}
+    #tinh-nang .feature{
+      display:block;
+      min-width:0;
+      margin:0;
+      padding:20px;
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:12px;
+    }
+    #tinh-nang .feature img{
+      width:100%;
+      height:auto;
+      margin-top:12px;
+      border-radius:8px;
+    }
     .persona .risk{font-size:14px;color:var(--muted)}
     .persona strong{display:block;font-size:14px;margin-top:10px}
     .links{list-style:none;padding:0;margin:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
@@ -153,7 +176,7 @@
     footer li{margin:4px 0}
     .social{display:flex;gap:12px;align-items:center}
     .social img{height:28px;width:auto}
-    @media (max-width:760px){.hero,.feature{grid-template-columns:1fr}.shots{grid-template-columns:repeat(2,1fr)}nav.top a{margin-left:0;margin-right:14px}}
+    @media (max-width:760px){.hero{grid-template-columns:1fr}#tinh-nang .wrap{grid-template-columns:1fr}.shots{grid-template-columns:repeat(2,1fr)}nav.top a{margin-left:0;margin-right:14px}}
   </style>
   <link rel="stylesheet" href="/assets/carousel.css">
 </head>
@@ -235,60 +258,30 @@
     <div class="wrap">
       <h2>SafePhone's anti-scam features</h2>
       <p class="intro">SafePhone combines constantly updated lists of scam phone numbers and domains with analysis of impersonation signals, so it protects you even when scammers switch numbers or domains.</p>
-      <img src="https://safephone.io.vn/assets/banner.png" alt="SafePhone's four main features: call blocking, link checking, fake website blocking and family alerts" loading="lazy" style="margin:0 auto 32px">
-
       <div class="feature">
         <div>
-          <h3>Block calls from unknown and scam numbers</h3>
+          <h3>Incoming Call Filter</h3>
           <p>Automatically blocks spam calls, robocalls and numbers showing signs of fraud before your phone rings. You can accept calls only from your contacts, or block by prefix, ending digits and number patterns — especially useful for protecting older adults.</p>
           <p><a href="https://safephone.io.vn/en/block-blacklisted-incoming-call.html">How to block unknown and scam numbers</a> · <a href="https://safephone.io.vn/en/block-incoming-call-by-number-patterns.html">How to block calls by number prefix</a></p>
-        </div>
-        <div class="shots">
-          <img src="https://safephone.io.vn/assets/screenshots/phone_blacklist_step_1.png" alt="Adding a scam phone number to the block list" loading="lazy">
-          <img src="https://safephone.io.vn/assets/screenshots/phone_blacklist_completed.png" alt="List of blocked phone numbers in SafePhone" loading="lazy">
-          <img src="https://safephone.io.vn/assets/screenshots/phone_blocker_noti.png" alt="SafePhone notification that a call from an unknown number was blocked" loading="lazy">
-          <img src="https://safephone.io.vn/assets/screenshots/phone_pattern_step_2.png" alt="Setting up call blocking by number prefix" loading="lazy">
+          <img src="/assets/phone_screening_mechanism_en.jpg" alt="Three layers of defense against scam calls: trusted contacts, prefix blocking and blacklist, alerts" width="1080" height="1080" loading="lazy">
         </div>
       </div>
 
       <div class="feature">
         <div>
-          <h3>Check suspicious links before opening them</h3>
+          <h3>Website Filter</h3>
           <p>Every link is checked before you visit it to detect phishing pages, fake websites and sites carrying malware. You get an early warning and avoid losing your bank account, social media account or personal data.</p>
           <p><a href="https://safephone.io.vn/en/screening-urls-before-openning.html">How to block scam websites</a></p>
-        </div>
-        <div class="shots">
-          <img src="https://safephone.io.vn/assets/screenshots/url_blacklist_step_1.png" alt="Adding a scam domain to the block list" loading="lazy">
-          <img src="https://safephone.io.vn/assets/screenshots/url_blacklist_completed.png" alt="List of blocked websites in SafePhone" loading="lazy">
-          <img src="https://safephone.io.vn/assets/screenshots/url-blocker.webp" alt="SafePhone blocking a malicious link" loading="lazy">
-          <img src="https://safephone.io.vn/assets/screenshots/fake-site-detection.webp" alt="Warning that a fake website was detected" loading="lazy">
+          <img src="/assets/url_screening_mechanism_en.jpg" alt="Three layers of defense against scam websites: blacklist, whitelist, impersonation check" width="1080" height="1080" loading="lazy">
         </div>
       </div>
 
       <div class="feature">
         <div>
-          <h3>Block fake websites and harmful content</h3>
-          <p>SafePhone analyzes page content to detect sites impersonating banks, online marketplaces and government agencies, as well as dangerous or inappropriate sites. This is especially useful for children and older adults.</p>
-          <p><a href="https://safephone.io.vn/en/how-to-check-a-websites-is-fake.html">How to check if a website is a scam</a> · <a href="https://safephone.io.vn/en/only-allow-access-trusted-sites.html">Block adult and harmful sites on your phone</a></p>
-        </div>
-        <div class="shots">
-          <img src="https://safephone.io.vn/assets/screenshots/url-all-settings.png" alt="Website blocking options in SafePhone" loading="lazy">
-          <img src="https://safephone.io.vn/assets/screenshots/safe-browser-in-action.webp" alt="SafePhone's safe browser filtering a web page" loading="lazy">
-          <img src="https://safephone.io.vn/assets/screenshots/main_screen.png" alt="SafePhone app home screen" loading="lazy">
-        </div>
-      </div>
-
-      <div class="feature">
-        <div>
-          <h3>Alerts when family members are at risk</h3>
+          <h3>Alert Channel Setup</h3>
           <p>When your parents or kids get a call from an unknown number or open a suspicious link, SafePhone sends an alert to a shared family channel so you can call them back and help in time — an extra layer of protection for your loved ones online.</p>
           <p><a href="https://safephone.io.vn/en/send-alerts-when-receiving-calls.html">Alerts for unknown calls</a> · <a href="https://safephone.io.vn/en/send-alert-when-open-url.html">Alerts when a suspicious link is opened</a></p>
-        </div>
-        <div class="shots">
-          <img src="https://safephone.io.vn/assets/screenshots/phone_alert_step_1.png" alt="Turning on unknown-call alerts for family members" loading="lazy">
-          <img src="https://safephone.io.vn/assets/screenshots/phone_alert_step_2.png" alt="Choosing the alert channel in SafePhone" loading="lazy">
-          <img src="https://safephone.io.vn/assets/screenshots/phone_alert_step_3.png" alt="Finishing family alert setup" loading="lazy">
-          <img src="https://safephone.io.vn/assets/screenshots/slack.jpg" alt="Unknown-call alert message sent to the family channel" loading="lazy">
+          <img src="/assets/free_alert_mechanism_en.jpg" alt="SafePhone alerts you when your child gets an unknown call or your mom taps an unknown link" width="1080" height="1080" loading="lazy">
         </div>
       </div>
 
