@@ -155,6 +155,7 @@
     .social img{height:28px;width:auto}
     @media (max-width:760px){.hero,.feature{grid-template-columns:1fr}.shots{grid-template-columns:repeat(2,1fr)}nav.top a{margin-left:0;margin-right:14px}}
   </style>
+  <link rel="stylesheet" href="/assets/carousel.css">
 </head>
 <body>
 
@@ -192,7 +193,41 @@
         <a class="btn" href="https://youtu.be/qJEXUKpFI2Y" rel="noopener" target="_blank">▶ Setup video tutorial</a>
       </div>
     </div>
-    <img src="https://safephone.io.vn/assets/screenshots/app_demo.webp" alt="SafePhone app blocking scam calls and fake links on Android" fetchpriority="high">
+    <div class="carousel" role="region" aria-roledescription="carousel" aria-label="SafePhone app screenshots">
+      <div class="carousel__track" tabindex="0">
+        <figure class="carousel__slide">
+          <img src="/assets/screenshots/carousel/1-protection.webp" alt="SafePhone home screen with call blocking and link blocking turned on" width="880" height="1492" fetchpriority="high">
+          <figcaption>Shields on for unknown calls and links</figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="/assets/screenshots/carousel/2-fake-site-warning.webp" alt="SafePhone warning that a website shows signs of impersonation" width="880" height="1492" loading="lazy">
+          <figcaption>Warns you about impersonating websites</figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="/assets/screenshots/carousel/3-link-check.webp" alt="SafePhone checking a link and blocking a site that is not on the trusted list" width="880" height="1492" loading="lazy">
+          <figcaption>Checks links before they open</figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="/assets/screenshots/carousel/4-link-blocker.webp" alt="Link checking screen with a list of blocked fake websites" width="880" height="1492" loading="lazy">
+          <figcaption>Blacklist of fake websites</figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="/assets/screenshots/carousel/5-call-rules.webp" alt="Call blocking rules by number prefix and blacklist" width="880" height="1492" loading="lazy">
+          <figcaption>Blocks calls by number prefix</figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="/assets/screenshots/carousel/6-trusted-contacts.webp" alt="Trusted contacts list with numbers of public organizations" width="880" height="1492" loading="lazy">
+          <figcaption>Trusted contacts can always reach you</figcaption>
+        </figure>
+        <figure class="carousel__slide">
+          <img src="/assets/screenshots/carousel/7-family-alert.webp" alt="Alert settings screen for sending alerts through Slack" width="880" height="1492" loading="lazy">
+          <figcaption>Sends alerts to your family</figcaption>
+        </figure>
+      </div>
+      <button class="carousel__btn carousel__btn--prev" type="button" data-step="-1" aria-label="Previous screenshot" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="carousel__btn carousel__btn--next" type="button" data-step="1" aria-label="Next screenshot" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <div class="carousel__dots"></div>
+    </div>
   </div>
 
   <!-- ===== FEATURES ===== -->
@@ -412,5 +447,6 @@
   </div>
 </footer>
 
+<script src="/assets/carousel.js" defer></script>
 </body>
 </html>

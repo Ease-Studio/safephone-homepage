@@ -174,6 +174,7 @@
       .social img{height:28px;width:auto}
       @media (max-width:760px){.hero{grid-template-columns:1fr}#tinh-nang .wrap{grid-template-columns:1fr}.shots{grid-template-columns:repeat(2,1fr)}nav.top a{margin-left:0;margin-right:14px}}
    </style>
+   <link rel="stylesheet" href="/assets/carousel.css">
 </head>
 <body>
 
@@ -211,7 +212,41 @@
             <a class="btn" href="https://youtu.be/qJEXUKpFI2Y" rel="noopener" target="_blank">▶ Video hướng dẫn cài đặt</a>
          </div>
       </div>
-      <img src="https://safephone.io.vn/assets/screenshots/app_demo.webp" alt="Giao diện app SafePhone chặn cuộc gọi lừa đảo và link giả mạo trên Android" fetchpriority="high">
+      <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Ảnh chụp màn hình ứng dụng SafePhone">
+         <div class="carousel__track" tabindex="0">
+            <figure class="carousel__slide">
+               <img src="/assets/screenshots/carousel/1-protection.webp" alt="Màn hình SafePhone với tính năng chặn số lạ và chặn link đang bật" width="880" height="1492" fetchpriority="high">
+               <figcaption>Bật lá chắn chặn số lạ và link lạ</figcaption>
+            </figure>
+            <figure class="carousel__slide">
+               <img src="/assets/screenshots/carousel/2-fake-site-warning.webp" alt="SafePhone cảnh báo một website có dấu hiệu mạo danh" width="880" height="1492" loading="lazy">
+               <figcaption>Cảnh báo website có dấu hiệu mạo danh</figcaption>
+            </figure>
+            <figure class="carousel__slide">
+               <img src="/assets/screenshots/carousel/3-link-check.webp" alt="SafePhone kiểm tra link và chặn trang không có trong danh sách tín nhiệm" width="880" height="1492" loading="lazy">
+               <figcaption>Kiểm tra link trước khi mở</figcaption>
+            </figure>
+            <figure class="carousel__slide">
+               <img src="/assets/screenshots/carousel/4-link-blocker.webp" alt="Màn hình kiểm tra link và danh sách website giả mạo bị chặn" width="880" height="1492" loading="lazy">
+               <figcaption>Danh sách đen các website giả mạo</figcaption>
+            </figure>
+            <figure class="carousel__slide">
+               <img src="/assets/screenshots/carousel/5-call-rules.webp" alt="Màn hình quy tắc chặn cuộc gọi theo đầu số và danh sách đen" width="880" height="1492" loading="lazy">
+               <figcaption>Chặn cuộc gọi theo đầu số</figcaption>
+            </figure>
+            <figure class="carousel__slide">
+               <img src="/assets/screenshots/carousel/6-trusted-contacts.webp" alt="Danh bạ tín nhiệm gồm số của các cơ quan, tổ chức" width="880" height="1492" loading="lazy">
+               <figcaption>Danh bạ tín nhiệm luôn gọi được cho bạn</figcaption>
+            </figure>
+            <figure class="carousel__slide">
+               <img src="/assets/screenshots/carousel/7-family-alert.webp" alt="Màn hình cài đặt gửi cảnh báo qua Slack" width="880" height="1492" loading="lazy">
+               <figcaption>Gửi cảnh báo cho người thân</figcaption>
+            </figure>
+         </div>
+         <button class="carousel__btn carousel__btn--prev" type="button" data-step="-1" aria-label="Ảnh trước" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+         <button class="carousel__btn carousel__btn--next" type="button" data-step="1" aria-label="Ảnh tiếp theo" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+         <div class="carousel__dots"></div>
+      </div>
    </div>
 
    <!-- ===== FEATURES ===== -->
@@ -402,5 +437,6 @@
    </div>
 </footer>
 
+<script src="/assets/carousel.js" defer></script>
 </body>
 </html>
